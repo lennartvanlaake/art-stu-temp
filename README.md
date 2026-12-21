@@ -6,7 +6,7 @@
 
 Writing proper frontend code is hard enough for semi-intelligent humans. It is even harder for stupid LLMs. Too many options and a lot of them are horrible. WordPress and friends are insecure, slow, expensive and annoying. React's use<whatever> makes my eyeballs hurt. 
 
-ArtStuTemp seeks to give our dumb little assistants a fighting chance at making websites that are reasonable to maintain, decently structured and easy to host in a secure and cheap way. Yes, Claude can probably do all of this in one prompt, but money is expensive. I'd like to give our little laptop-gremlins a chance at making semi-decent websites for your resume or your grandma's bridge club. 
+ArtStuTemp seeks to give our dumb little assistants a fighting chance at making websites that are reasonable to maintain, decently structured and easy to host in a secure and cheap way. Yes, Claude can probably do all of this in one prompt, but money is expensive. I'd like to give our little laptop-gremlins a chance at making semi-decent websites for your resume or your grandma's bridge club. It is flexible enough that a slightly-less stupid model with some love and patience from the human side can build fancy animations, use whichever library and edit polymorphic entities on the CMS.
 
 Built with [Eleventy](https://www.11ty.dev/), [TSX](https://github.com/mdubroff/jsx-async-runtime) layouts, [Sveltia CMS](https://github.com/sveltia/sveltia-cms), and [Alpine.js](https://alpinejs.dev/).
 
