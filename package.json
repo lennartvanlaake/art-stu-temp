@@ -11,7 +11,7 @@
     "serve": "eleventy --serve",
     "debug": "DEBUG=* eleventy",
     "typecheck": "tsc --noEmit",
-    "check": "eleventy && bun test tests/alignment tests/links",
+    "check": "eleventy && tsc --noEmit && bun test tests/alignment tests/links",
     "test": "bun test tests/alignment tests/links"
   },
   "engines": {

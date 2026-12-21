@@ -52,7 +52,6 @@ const settings = {
       fields: [
         { label: "Site Title", name: "title", widget: "string" },
         { label: "Site Description", name: "description", widget: "text" },
-        { label: "Site URL", name: "url", widget: "string" },
       ],
     },
   ],
